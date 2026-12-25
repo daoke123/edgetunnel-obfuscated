@@ -1,10 +1,10 @@
 name = "edgetunnel-obfuscated"
 main = "_worker.js"
-compatibility_date = "2026-07-28"
+compatibility_date = "2026-12-24"
 keep_vars = true
 
 [[kv_namespaces]]
 binding = "KV"
-id = "eea4d5a1677a4036a2dbdc1c392a1706"
+id = "9848816a97de4b93a518b5c9716ae942"
 
 
